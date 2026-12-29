@@ -22,5 +22,11 @@ namespace WebApplication1.Controllers
             })
             .ToArray();
         }
+
+        [Route("ah")]
+        public IActionResult Ahmar()
+        {
+            return Ok("Ahmar");
+        }
     }
 }
